@@ -19,10 +19,10 @@ export const SITE = {
   phone: "+91 9876543210",
   email: "info@iknack.com",
   social: {
-    instagram: "https://instagram.com/",
+    instagram: "https://www.instagram.com/iknack_india/",
     facebook: "https://facebook.com/",
-    linkedin: "https://linkedin.com/",
+    linkedin: "https://www.linkedin.com/company/i-knack",
     twitter: "https://twitter.com/",
-    youtube: "https://youtube.com/",
+    youtube: "https://www.youtube.com/@i-Knack",
   },
 };
