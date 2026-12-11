@@ -81,7 +81,7 @@ export default async function AboutPage() {
     <div>
       <PageHero media={hero} />
 
-      <div className="mx-auto max-w-6xl divide-y divide-white/10 px-4 md:px-0">
+      <div className="site-container divide-y divide-white/10">
         {/* About Us: story left, key facts right */}
         <section className="py-20 md:py-28">
           <FadeInOnScroll>
@@ -114,7 +114,7 @@ export default async function AboutPage() {
             <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-neutral-900">
                 <Image
-                  src="/about-us-img1.webp"
+                  src="/about-us-img1.png"
                   alt="iKnack team at work"
                   fill
                   sizes="(min-width: 768px) 560px, 100vw"

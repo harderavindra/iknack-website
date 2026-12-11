@@ -109,19 +109,45 @@ a.spline-watermark {
   z-index: 99;
 }
 
+/* Same box as the header (px-4 md:px-8 gutter, max-w-6xl, px-6 inside), so
+   content edges line up with the logo and the last nav link. */
+.intro-content,
+.service-grid-section,
+.why-us-content {
+  box-sizing: border-box;
+  width: calc(100% - 4rem);
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .intro-content,
+  .service-grid-section,
+  .why-us-content {
+    width: calc(100% - 2rem);
+  }
+}
+
 .intro-content {
   display: flex;
   position: relative;
   align-items: flex-start;
-  justify-content: flex-start;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 1.5rem 15vh; /* room for the "i" exit after the last word */
+  justify-content: space-between;
+  padding-bottom: 15vh; /* room for the "i" exit after the last word */
 }
 
-.intro-content .intro-text,
+/* Highlights column is exactly as wide as its longest word and sits on the
+   right edge of the box (in line with "Contact"); the text takes the rest. */
+.intro-content .intro-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
 .intro-content .intro-highlights {
-  width: 50vw;
+  flex: none;
 }
 
 .intro-content .intro-text {
@@ -145,7 +171,9 @@ a.spline-watermark {
 }
 
 .intro-highlights ul {
-  font-size: 80px;
+  /* 80px on wide screens; narrower screens shrink so the longest word
+     (INTERACTIVE ≈ 7.4em) stays within ~55% of the content box. */
+  font-size: min(80px, calc((min(100vw - 4rem, 72rem) - 3rem) * 0.55 / 7.4));
   font-family: var(--font-poppins), "Poppins", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
@@ -260,9 +288,8 @@ a.spline-watermark {
 
 /* Service grid (links to /services#slug) */
 .service-grid-section {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 36px 1.5rem 40px;
+  padding-top: 36px;
+  padding-bottom: 40px;
 }
 
 .service-grid {
@@ -332,9 +359,8 @@ a.spline-watermark {
 
 /* Why us */
 .why-us-content {
-  margin: 0 auto;
-  max-width: 1280px;
-  padding: 100px 1.5rem;
+  padding-top: 100px;
+  padding-bottom: 100px;
 }
 
 .why-us-content h3 {
@@ -427,7 +453,7 @@ a.spline-watermark {
   .intro-highlights ul {
     /* Scale with the screen so the longest word (INTERACTIVE ≈ 8.4em incl. the "i" mark)
        fills the width without overflowing. */
-    font-size: clamp(34px, calc((100vw - 56px) / 8.4), 72px);
+    font-size: clamp(30px, calc((100vw - 88px) / 8.4), 72px);
     gap: 2rem;
     padding: 0 0 4rem;
   }

@@ -33,7 +33,7 @@ export default async function ServicesPage() {
         </FadeInOnScroll>
       </div>
 
-      <section className="mx-auto max-w-6xl px-4 py-20 md:px-0 md:py-28" aria-label="Our services">
+      <section className="site-container py-20 md:py-28" aria-label="Our services">
         <div className="divide-y divide-white/10">
           {services.map((service) => (
             <ServiceRow key={service.title} service={service} />

@@ -58,7 +58,7 @@ export default async function ServicesCmsPage() {
         </div>
       </section>
 
-      <section className="px-4 py-20 md:px-8 md:py-28 max-w-6xl mx-auto">
+      <section className="site-container py-20 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[160px_1fr]">
           <div>
             <span className="text-lg font-medium text-white md:sticky md:top-32">Our Services</span>

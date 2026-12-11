@@ -33,9 +33,9 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-neutral-900/90 px-4 pt-12 pb-6 md:px-8 md:pt-14">
+    <footer className="bg-neutral-900/90 pt-12 pb-6 md:pt-14">
       {/* Mobile: steps stacked, full-width CTA, social row. lg+: everything on one row. */}
-      <div className="mx-auto flex max-w-6xl flex-col gap-10 lg:flex-row lg:items-center lg:gap-10">
+      <div className="site-container flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-10">
         <div className="flex flex-col gap-8 lg:flex-1 lg:flex-row lg:items-center lg:justify-start lg:gap-8">
           <ol className="flex flex-col gap-5 sm:flex-row sm:flex-wrap sm:gap-8">
             {STEPS.map(({ title, text, Icon }) => (
@@ -79,7 +79,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-8 flex max-w-6xl flex-col gap-4 border-t border-white/10 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
+      <div className="site-container mt-8 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
         <nav className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Legal">
           {LEGAL_LINKS.map((link) => (
             <Link key={link.href} href={link.href} className="py-1 hover:text-sky-400">

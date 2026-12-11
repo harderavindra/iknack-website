@@ -1,21 +1,24 @@
 .work-category {
-  padding: 3rem 0;
+  /* Same box as the header / site-container: carousels clip in line with
+     the logo and the last nav link. */
+  box-sizing: border-box;
+  padding: 3rem 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  max-width: 1280px;
+  width: calc(100% - 2rem);
+  max-width: 72rem;
   margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .work-category {
+    width: calc(100% - 4rem);
+  }
 }
 
 .work-category-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1rem;
-}
-
-@media (min-width: 768px) {
-  .work-category-header {
-    padding: 0 2rem;
-  }
 }
 
 .work-category-header h2 {
@@ -48,13 +51,7 @@
 
 .work-category-track {
   margin-top: 1.5rem;
-  padding: 0 1rem 0.5rem;
-}
-
-@media (min-width: 768px) {
-  .work-category-track {
-    padding: 0 2rem 0.5rem;
-  }
+  padding: 0 0 0.5rem;
 }
 
 .work-category-track .swiper-slide {

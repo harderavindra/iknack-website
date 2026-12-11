@@ -6,6 +6,20 @@
   --accent: #38bdf8;
 }
 
+/* Page content box. Mirrors the header (px-4 md:px-8 gutter, max-w-6xl,
+   px-6 inside) so content lines up with the logo and the last nav link. */
+@utility site-container {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+
+  @media (width >= 48rem) {
+    width: calc(100% - 4rem);
+  }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
