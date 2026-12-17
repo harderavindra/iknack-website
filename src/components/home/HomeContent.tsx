@@ -197,11 +197,6 @@ export default function HomeContent({
         ease: "none",
         scrollTrigger: { trigger: ".story-section", start: "top 75%", end: "top 60%", scrub: 1 },
       });
-      gsap.to(".story-section .text-story", {
-        color: "#29abe2",
-        ease: "none",
-        scrollTrigger: { trigger: ".story-section", start: "top 30%", end: "top 20%", scrub: 1 },
-      });
       gsap.to(".story-section .text-moves", {
         opacity: 1,
         width: "auto",
@@ -217,7 +212,7 @@ export default function HomeContent({
 
     mm.add("(max-width: 900px)", () => {
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        gsap.set(".story-section .text-story", { opacity: 1, color: "#29abe2" });
+        gsap.set(".story-section .text-story", { opacity: 1 });
         gsap.set(".story-section .text-moves", { opacity: 1, width: "auto" });
         gsap.set(".story-section .line-two", { opacity: 1 });
         return;
@@ -226,7 +221,6 @@ export default function HomeContent({
         .timeline({ scrollTrigger: { trigger: ".story-section .story-content", start: "top 80%" } })
         .to(".story-section .text-story", { opacity: 1, duration: 0.5, ease: "power2.out" })
         .to(".story-section .text-moves", { opacity: 1, width: "auto", duration: 0.6, ease: "power2.out" })
-        .to(".story-section .text-story", { color: "#29abe2", duration: 0.4 }, "<")
         .to(".story-section .line-two", { opacity: 1, duration: 0.6, ease: "power2.out" }, "-=0.2");
     });
     // Mobile: the moving "i" layer is hidden, so each highlight word gets its own brand "i"
@@ -334,7 +328,7 @@ export default function HomeContent({
           </div>
           <div className="line-two" style={{ opacity: 0 }}>
             <span className="text-brand">Brands </span>
-            <span className="text-beyond" style={{ color: "#29abe2" }}>
+            <span className="text-beyond">
               Beyond{" "}
             </span>
             <span className="text-the">the </span>
@@ -372,7 +366,7 @@ export default function HomeContent({
               <div className="why-item" key={item.number}>
                 <h4>{item.title}</h4>
                 <div className="info">
-                  <p className="text-xl">{item.text}</p>
+                  <p className="text-base md:text-xl">{item.text}</p>
                 </div>
               </div>
             ))}

@@ -33,12 +33,11 @@ export default function ContactPage() {
       {/* Mobile: one full-width column. lg+: intro and details left, form card right. */}
       <div className="site-container grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-16">
         <div>
-          <p className="text-sm font-semibold tracking-wide text-sky-400">CONTACT US</p>
-          <h1 className="mt-3 text-3xl font-bold leading-tight text-white">
+          <h1 className="text-xl font-bold leading-tight text-white md:text-3xl">
             Let&apos;s create something meaningful.
           </h1>
-          <p className="mt-6 text-lg leading-relaxed text-neutral-300">Share your vision, goals and ambitions.</p>
-          <p className="mt-3 text-lg leading-relaxed text-neutral-300">
+          <p className="mt-6 text-base leading-relaxed md:text-lg text-neutral-300">Share your vision, goals and ambitions.</p>
+          <p className="mt-3 text-base leading-relaxed md:text-lg text-neutral-300">
             Our team will shape the strategy, creativity and execution required to bring it to life.
           </p>
 

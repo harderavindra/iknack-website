@@ -38,7 +38,7 @@ export default function ContactForm() {
 
   return (
     <div>
-      <h2 className="text-2xl font-bold text-white">Start the conversation</h2>
+      <h2 className="text-xl font-bold text-white md:text-2xl">Start the conversation</h2>
       <p className="mt-3 max-w-xl leading-relaxed text-neutral-300">
         Whether you&apos;re building a new brand, launching a campaign, producing content or exploring innovative
         possibilities, we&apos;re ready to collaborate and create something exceptional together.

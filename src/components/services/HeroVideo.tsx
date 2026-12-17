@@ -2,7 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function HeroVideo({ src, poster }: { src: string; poster?: string }) {
+export default function HeroVideo({
+  src,
+  poster,
+  loop = true,
+}: {
+  src: string;
+  poster?: string;
+  /** false: play once and stop on the last frame. */
+  loop?: boolean;
+}) {
   const ref = useRef<HTMLVideoElement>(null);
   const [loaded, setLoaded] = useState(false);
 
@@ -30,7 +39,7 @@ export default function HeroVideo({ src, poster }: { src: string; poster?: strin
         poster={poster}
         autoPlay
         muted
-        loop
+        loop={loop}
         playsInline
         preload="auto"
         onLoadedData={() => setLoaded(true)}

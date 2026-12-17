@@ -4,11 +4,11 @@ import HeroVideo from "@/components/services/HeroVideo";
 import type { PageHeroMedia } from "@/lib/data/page-heroes";
 
 // Full-width hero shared by /about, /services and /our-work, so they are all the same size.
-export default function PageHero({ media }: { media: PageHeroMedia }) {
+export default function PageHero({ media, loop = true }: { media: PageHeroMedia; loop?: boolean }) {
   return (
     <section className="relative h-[50svh] md:h-[85svh] md:min-h-[560px] w-full overflow-hidden bg-background">
       {media.type === "video" ? (
-        <HeroVideo src={media.src} poster={media.poster} />
+        <HeroVideo src={media.src} poster={media.poster} loop={loop} />
       ) : (
         <Image
           src={media.src}

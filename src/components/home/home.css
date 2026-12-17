@@ -286,6 +286,11 @@ a.spline-watermark {
   display: inline-block;
 }
 
+/* inline-block drops the trailing space, so space the words explicitly. */
+.story-content .line-one .text-story {
+  margin-right: 0.25em;
+}
+
 /* Service grid (links to /services#slug) */
 .service-grid-section {
   padding-top: 36px;
@@ -450,6 +455,14 @@ a.spline-watermark {
     padding: 4rem 0 2rem;
   }
 
+  .intro-text-content p {
+    font-size: 16px; /* body copy 16px, paragraph headings 20px on mobile */
+  }
+
+  .intro-text-content .intro-title {
+    font-size: 20px;
+  }
+
   .intro-highlights ul {
     /* Scale with the screen so the longest word (INTERACTIVE ≈ 8.4em incl. the "i" mark)
        fills the width without overflowing. */
@@ -519,7 +532,7 @@ a.spline-watermark {
 
   .story-section .story-content {
     position: static;
-    font-size: 2.5rem;
+    font-size: 26px;
     padding: 4rem 0 0;
   }
 
@@ -543,8 +556,13 @@ a.spline-watermark {
     gap: 0.5rem;
   }
 
+  .why-us-content h2 {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+
   .why-us-content .why-list .why-item h4 {
-    font-size: 28px;
+    font-size: 20px;
     min-width: 0;
   }
 }

@@ -40,8 +40,8 @@ const TEAM_PARAGRAPHS = [
 ];
 
 // One type scale for the whole page (matches the service rows on /services).
-const HEADING = "text-3xl font-bold leading-tight text-white";
-const PARAGRAPH = "text-lg leading-relaxed text-neutral-300";
+const HEADING = "text-xl font-bold leading-tight text-white md:text-3xl";
+const PARAGRAPH = "text-base leading-relaxed text-neutral-300 md:text-lg";
 
 function Paragraphs({ items }: { items: string[] }) {
   return (
@@ -79,7 +79,7 @@ export default async function AboutPage() {
 
   return (
     <div>
-      <PageHero media={hero} />
+      <PageHero media={hero} loop={false} />
 
       <div className="site-container divide-y divide-white/10">
         {/* About Us: story left, key facts right */}
@@ -111,8 +111,9 @@ export default async function AboutPage() {
         {/* Our Approach: image left, text right */}
         <section className="py-20 md:py-28">
           <FadeInOnScroll>
-            <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-neutral-900">
+            {/* md+: the image cell stretches to the text column's height. */}
+            <div className="grid gap-10 md:grid-cols-2 md:gap-16">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-neutral-900 md:aspect-auto md:h-full">
                 <Image
                   src="/about-us-img1.png"
                   alt="iKnack team at work"
