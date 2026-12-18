@@ -29,7 +29,9 @@ const STEPS = [
 
 export default function ContactPage() {
   return (
-    <section className="py-16 md:py-24">
+    <section className="pt-32 pb-16 md:pt-36 md:pb-24">
+      {/* <main> is pulled up under the sticky header (for heroes); this page has no hero,
+          so the extra top padding keeps the heading clear of the nav bar. */}
       {/* Mobile: one full-width column. lg+: intro and details left, form card right. */}
       <div className="site-container grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-16">
         <div>
