@@ -51,7 +51,7 @@ export default async function ServicesCmsPage() {
           />
         </div>
         <div className="flex h-full w-full items-center bg-background px-6 py-10 sm:px-10 lg:px-16">
-          <h1 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="text-xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">
             Creative solutions <br />
             crafted for impact.
           </h1>
